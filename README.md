@@ -3,6 +3,8 @@
 Python implementation of the **Slash Command Language (SCL)** — a minimal
 syntax for embedding executable commands within natural-language text.
 
+[![PyPI](https://img.shields.io/pypi/v/slash-command)](https://pypi.org/project/slash-command/)
+
 See the [SCL specification](https://github.com/monperrus/slash_command) for the full
 grammar, normative algorithm, and conformance criteria.
 
