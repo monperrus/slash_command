@@ -26,8 +26,8 @@ classifiers = [
 dev = ["pytest", "pytest-cov", "mypy", "ruff"]
 
 [project.urls]
-Homepage = "https://github.com/monperrus/scl"
-"Bug Tracker" = "https://github.com/monperrus/scl/issues"
+Homepage = "https://github.com/monperrus/slash_command"
+"Bug Tracker" = "https://github.com/monperrus/slash_command/issues"
 
 [tool.hatch.version]
 path = "slash_command/__init__.py"
