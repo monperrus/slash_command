@@ -6,13 +6,13 @@ syntax for embedding executable commands within natural-language text.
 ## Install
 
 ```bash
-pip install slash-command
+pip install pyscl
 ```
 
 ## Usage
 
 ```python
-from slash_command import parse, Text, Command
+from pyscl import parse, Text, Command
 
 doc = parse('Please /search "quantum computing" and then /exit')
 
@@ -28,7 +28,7 @@ Output:
 ```
 text: 'Please '
 command: 'search', args: ['quantum computing']
-text: ' and then '
+text: 'and then '
 command: 'exit', args: []
 ```
 
