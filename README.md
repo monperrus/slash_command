@@ -1,4 +1,4 @@
-# slash-command
+# pyscl
 
 Python implementation of the **Slash Command Language (SCL)** — a minimal
 syntax for embedding executable commands within natural-language text.
