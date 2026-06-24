@@ -1,7 +1,7 @@
 # slash-command
 
-Python reference implementation of the **Slash Command Language (SCL)** — a
-minimal syntax for embedding executable commands within natural-language text.
+Python implementation of the **Slash Command Language (SCL)** — a minimal
+syntax for embedding executable commands within natural-language text.
 
 ## Install
 
@@ -45,5 +45,5 @@ not followed by a letter, is returned as plain text.
 
 ## Specification
 
-See [RFC.md](https://github.com/monperrus/slash-rfc/blob/main/README.md) for
-the full grammar, normative algorithm, and conformance criteria.
+See the [SCL specification](https://github.com/monperrus/scl) for the full
+grammar, normative algorithm, and conformance criteria.

@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "pyscl"
 version = "0.1.0"
-description = "Slash Command Language (SCL) — reference implementation"
+description = "Slash Command Language (SCL) — Python implementation"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
@@ -26,7 +26,8 @@ classifiers = [
 dev = ["pytest", "pytest-cov", "mypy", "ruff"]
 
 [project.urls]
-Homepage = "https://github.com/monperrus/slash-rfc"
+Homepage = "https://github.com/monperrus/scl"
+"Bug Tracker" = "https://github.com/monperrus/scl/issues"
 
 [tool.hatch.version]
 path = "pyscl/__init__.py"

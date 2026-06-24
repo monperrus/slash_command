@@ -1,8 +1,4 @@
-"""Normative test suite for the Slash Command Language (SCL).
-
-Each test class corresponds to a section of RFC.md.  Passing this suite is
-the conformance criterion for any SCL implementation.
-"""
+"""Test suite for the pyscl SCL implementation."""
 
 from __future__ import annotations
 
