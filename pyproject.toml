@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "pyscl"
+name = "slash_command"
 version = "0.1.0"
 description = "Slash Command Language (SCL) — Python implementation"
 readme = "README.md"
@@ -30,14 +30,14 @@ Homepage = "https://github.com/monperrus/scl"
 "Bug Tracker" = "https://github.com/monperrus/scl/issues"
 
 [tool.hatch.version]
-path = "pyscl/__init__.py"
+path = "slash_command/__init__.py"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 
 [tool.mypy]
 strict = true
-files = ["pyscl"]
+files = ["slash_command"]
 
 [[tool.mypy.overrides]]
 module = ["tests.*"]

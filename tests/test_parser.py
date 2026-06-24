@@ -1,8 +1,8 @@
-"""Test suite for the pyscl SCL implementation."""
+"""Test suite for the slash_command SCL implementation."""
 
 from __future__ import annotations
 
-from pyscl import Command, Text, parse
+from slash_command import Command, Text, parse
 
 # ---------------------------------------------------------------------------
 # Helpers

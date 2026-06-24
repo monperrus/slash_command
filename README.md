@@ -1,18 +1,21 @@
-# pyscl
+# slash_command
 
 Python implementation of the **Slash Command Language (SCL)** — a minimal
 syntax for embedding executable commands within natural-language text.
 
+See the [SCL specification](https://github.com/monperrus/scl) for the full
+grammar, normative algorithm, and conformance criteria.
+
 ## Install
 
 ```bash
-pip install pyscl
+pip install slash_command
 ```
 
 ## Usage
 
 ```python
-from pyscl import parse, Text, Command
+from slash_command import parse, Text, Command
 
 doc = parse('Please /search "quantum computing" and then /exit')
 
@@ -23,27 +26,3 @@ for segment in doc:
         print(f"text: {segment.content!r}")
 ```
 
-Output:
-
-```
-text: 'Please '
-command: 'search', args: ['quantum computing']
-text: 'and then '
-command: 'exit', args: []
-```
-
-## Argument forms
-
-| Form | Example | `args` |
-|------|---------|--------|
-| No-argument | `/exit` | `[]` |
-| Raw | `/search python async` | `["python async"]` |
-| Quoted | `/tag "foo" "bar"` | `["foo", "bar"]` |
-
-Parsing is total — it never raises. A `/` that is not at a word boundary, or
-not followed by a letter, is returned as plain text.
-
-## Specification
-
-See the [SCL specification](https://github.com/monperrus/scl) for the full
-grammar, normative algorithm, and conformance criteria.
